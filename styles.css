@@ -305,8 +305,16 @@ a {
     background: var(--surface);
 }
 
+.section > .experience-entry {
+    grid-column: 2;
+}
+
 .experience-entry {
     padding: 30px;
+}
+
+.experience-entry + .experience-entry {
+    margin-top: 20px;
 }
 
 .entry-header,
