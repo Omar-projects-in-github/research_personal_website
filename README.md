@@ -57,21 +57,3 @@ No backend, database, authentication service, paid hosting, or external applicat
 ├── favicon.svg
 ├── robots.txt
 └── README.md
-
-### File Overview
-
-- `index.html`: Page structure and academic content.
-- `styles.css`: Visual design, responsive layout, and print styles.
-- `script.js`: Mobile navigation and dynamic footer year.
-- `favicon.svg`: Browser-tab icon.
-- `robots.txt`: Instructions for public web crawlers.
-- `README.md`: Project documentation and maintenance instructions.
-- `assets/images/profile.jpg`: Local-only profile photograph. It is intentionally excluded from GitHub.
-
-## Profile Photograph
-
-The deployed website needs a publicly accessible photograph. GitHub Pages cannot access files that remain outside the repository.
-
-The photograph should be added to the repository if it is safe to publish:
-
-```bash
