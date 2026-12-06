@@ -55,7 +55,4 @@ No backend, database, authentication service, paid hosting, or external applicat
 ├── script.js
 ├── favicon.svg
 ├── robots.txt
-├── README.md
-└── assets/
-    └── images/
-        └── profile.jpg
+└── README.md
